@@ -95,11 +95,3 @@ vvp custom_alu_basys3/tb/alu_sim
 4. Add `constraints/basys3_alu.xdc`.
 5. Add `tb/tb_alu_core.v` as a simulation source.
 6. Run simulation, synthesis, implementation, then generate bitstream.
-
-## Project Pitch
-
-This design demonstrates more than basic arithmetic. It shows how a hardware ALU can:
-
-- generate processor-relevant flags for conditional control flow,
-- trap invalid arithmetic cases before they corrupt state, and
-- stay practical for FPGA deployment with a clean board interface and timing-friendly top-level structure.
